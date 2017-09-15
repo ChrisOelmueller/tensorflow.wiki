@@ -1,3 +1,3 @@
 - [`create_partitioned_variables`](https://www.tensorflow.org/api_docs/python/tf/create_partitioned_variables) Args
-- [`einsum`] (https://www.tensorflow.org/api_docs/python/tf/einsum) enumerated list, Args
+- [`einsum`](https://www.tensorflow.org/api_docs/python/tf/einsum) enumerated list, Args
 - `true` / `false`
